@@ -1,0 +1,8 @@
+mujoco>=3.0
+mediapy
+numpy
+scipy
+sympy
+pandas
+matplotlib
+pyserial   # only needed for scripts/serial_reader.py (IMU capture)
