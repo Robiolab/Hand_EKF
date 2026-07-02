@@ -1,0 +1,13 @@
+# Core scientific stack
+numpy
+scipy
+pandas
+matplotlib
+sympy
+
+# Physics simulation and rendering
+mujoco
+mediapy
+
+# Serial data acquisition (scripts/serial_reader_mpu.py)
+pyserial
